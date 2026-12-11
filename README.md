@@ -1,6 +1,6 @@
 # MRFlow
 
-**MRFlow: Report-Conditioned Autoregressive Flow Matching for Variable-Length 3D Brain MRI.**
+**MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports.**
 
 [![Paper](https://img.shields.io/badge/Paper-coming%20soon-lightgrey)](#)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-MRFlow-yellow)](https://huggingface.co/teodora-spasojevic-fau/MRFlow)
@@ -49,8 +49,7 @@ MRFlow-generated series (generated from the same 4,000 training reports) and alw
 | 8,000 real | 0.729 [0.720, 0.739] | +0.029 [+0.021, +0.037] |
 | 69,436 real (upper bound) | 0.800 [0.790, 0.809] | +0.099 [+0.087, +0.112] |
 
-Adding 4,000 MRFlow series to 4,000 real series matches training on 8,000 real series
-(paired difference −0.002 [−0.010, +0.007]).
+Adding 4,000 MRFlow series to 4,000 real series matches training on 8,000 real series.
 
 Generated series for two test reports (an SWI axial and a FLAIR coronal series). Each method gets the
 same report, sequence and plane. The real series is on the left and the last column zooms into
