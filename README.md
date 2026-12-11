@@ -41,10 +41,16 @@ MRFlow-generated series (generated from the same 4,000 training reports) and alw
 | Classifier training data | AUROC ↑ | ΔAUROC ↑ |
 |---|---|---|
 | 4,000 real | 0.701 [0.689, 0.712] | – |
-| 4,000 generated | 0.707 [0.695, 0.718] | +0.006 [−0.003, +0.017] |
+| 4,000 WARP-MR | 0.679 [0.667, 0.691] | −0.022 [−0.032, −0.012] |
+| 4,000 MRFlow | 0.707 [0.695, 0.718] | +0.006 [−0.003, +0.017] |
 | 4,000 real + conventional augmentation | 0.717 [0.707, 0.728] | +0.016 [+0.009, +0.024] |
-| **4,000 real + 4,000 generated** | **0.731 [0.720, 0.742]** | **+0.030 [+0.023, +0.040]** |
+| 4,000 real + 4,000 WARP-MR | 0.714 [0.704, 0.725] | +0.014 [+0.006, +0.022] |
+| **4,000 real + 4,000 MRFlow** | **0.731 [0.720, 0.742]** | **+0.030 [+0.023, +0.040]** |
+| 8,000 real | 0.729 [0.720, 0.739] | +0.029 [+0.021, +0.037] |
 | 69,436 real (upper bound) | 0.800 [0.790, 0.809] | +0.099 [+0.087, +0.112] |
+
+Adding 4,000 MRFlow series to 4,000 real series matches training on 8,000 real series
+(paired difference −0.002 [−0.010, +0.007]).
 
 Generated series for two test reports (an SWI axial and a FLAIR coronal series). Each method gets the
 same report, sequence and plane. The real series is on the left and the last column zooms into
