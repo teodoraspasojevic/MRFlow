@@ -3,6 +3,7 @@
 **MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports.**
 
 [![Paper](https://img.shields.io/badge/Paper-coming%20soon-lightgrey)](#)
+[![Project page](https://img.shields.io/badge/Project%20page-MRFlow-ff69a0)](https://teodoraspasojevic.com/publications/mrflow)
 [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-MRFlow-yellow)](https://huggingface.co/teodora-spasojevic-fau/MRFlow)
 [![Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-MR--RATE-orange)](https://huggingface.co/datasets/Forithmus/MR-RATE)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue)](LICENSE)
@@ -16,7 +17,13 @@ applied over sequence type and report.
 
 ## Method
 
-![MRFlow overview](assets/overview.png)
+![MRFlow method animation](assets/method_animation.svg)
+
+A series is generated block by block: each new block starts as noise and is integrated over 201
+Euler steps by the STDiT, conditioned on the previous block, the report tokens (cross-attention), a
+pooled report embedding, and the sequence type and plane.
+
+![MRFlow rollout on a generated T1w axial series](assets/rollout.gif)
 
 ## Results
 
